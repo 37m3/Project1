@@ -1,0 +1,12 @@
+[project]
+name = "bft-browser-forensics"
+version = "1.0.0"
+description = "Forensically sound Chrome vs Edge evidence locator (history, RAM, file slack, user actions)"
+requires-python = ">=3.9"
+dependencies = ["pytsk3"]
+
+[project.scripts]
+bft = "bft.cli:main"
+
+[tool.setuptools]
+packages = ["bft", "bft.parsers"]

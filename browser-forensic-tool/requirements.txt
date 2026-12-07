@@ -1,0 +1,6 @@
+pytsk3>=20230125        # disk images, deleted files, file slack
+pytest>=7               # tests
+# optional:
+# volatility3>=2.5      # RAM process listing / per-process dumps
+# libewf-python         # E01 images
+# libesedb-python       # Legacy Edge (WebCacheV01.dat, spartan.edb)
